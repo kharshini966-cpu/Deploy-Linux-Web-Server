@@ -8,22 +8,24 @@ The objective was to understand cloud computing fundamentals, Linux server admin
 
 ## Architecture Diagram
 
+
+## Architecture Diagram
+
 ```mermaid
 flowchart TD
-    A[Internet / Website Visitor]
-    B[AWS Security Group]
-    C[Amazon EC2 Instance]
-    D[Ubuntu Server 24.04 LTS]
-    E[Nginx Web Server]
-    F[HTML and CSS Website]
+    A["Internet / Website Visitor"]
+    B["AWS Security Group"]
+    C["Amazon EC2 Instance"]
+    D["Ubuntu Server 24.04 LTS"]
+    E["Nginx Web Server"]
+    F["HTML and CSS Website"]
+    G["Windows PowerShell"]
 
     A -->|HTTP Port 80| B
     B --> C
     C --> D
     D --> E
     E --> F
-
-    G[Windows PowerShell]
     G -->|SSH Port 22| B
 ```
 
