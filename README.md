@@ -6,8 +6,6 @@ This project demonstrates how to deploy a static website on an AWS EC2 instance 
 
 The objective was to understand cloud computing fundamentals, Linux server administration, SSH connectivity, security groups, and web server deployment through practical implementation.
 
-## Architecture Diagram
-
 
 ## Architecture Diagram
 
